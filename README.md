@@ -1,34 +1,41 @@
-# 👋 Hola, soy Julian Cediel
+# Hola, soy Julián Cediel
 
-🎓 Tecnólogo en Sistematización de Datos egresado de la Universidad Distrital Francisco José de Caldas (2025).
+Tecnólogo en Sistematización de Datos de la Universidad Distrital Francisco José de Caldas (2025), en Bogotá. Me gusta el desarrollo backend y web, sobre todo armar sistemas completos que resuelvan problemas reales de un negocio, desde la base de datos hasta la pantalla que usa el cliente.
 
-💻 Apasionado por el desarrollo web, la resolución de problemas y la creación de soluciones funcionales con tecnologías modernas.
+## Tecnologías
 
-## 🚀 Tecnologías y herramientas
+| Área | Herramientas |
+|---|---|
+| Lenguajes | Python, JavaScript, TypeScript, Java, SQL |
+| Backend | FastAPI, Django, SQLAlchemy, APIs REST, JWT |
+| Frontend | Next.js, React, Tailwind CSS, HTML y CSS |
+| Bases de datos | PostgreSQL, MongoDB, MySQL |
+| Infraestructura | Docker y Docker Compose, Git y GitHub, Render, Vercel |
+| Integraciones | Facturación electrónica DIAN (Factus), WhatsApp Cloud API, pasarelas de pago (Wompi, Mercado Pago) |
 
-- **Lenguajes:** Python, Java, C++, JavaScript
-- **Frameworks:** Django, Bootstrap
-- **Bases de datos:** PostgreSQL, MySQL
-- **Herramientas:** Git, GitHub, VS Code, pgAdmin
-- **Otros:** MVC, APIs REST, despliegue en Render
+## Proyecto destacado
 
-## 🛠️ Proyecto Destacado
+### Plataforma ERP y tienda en línea para pastelerías (proyecto de grado)
 
-### 🛒 E-commerce con Django
-Sistema completo para una pastelería con funcionalidades para clientes y administradores:
-- Gestión de productos, pedidos y usuarios
-- Carrito de compras y sistema de calificaciones
-- Panel administrativo con gráficas, ingresos y reportes PDF
-- Desarrollado con Django, HTML, CSS, JavaScript, PostgreSQL
+Sistema que reúne en un solo lugar la operación de una pastelería, es decir, la tienda en línea para los clientes y el panel interno para el personal. Está hecho con microservicios en FastAPI detrás de un API Gateway, dos frontends en Next.js y TypeScript, PostgreSQL y MongoDB, todo corriendo en Docker Compose.
 
-🔗 Repositorio: [github.com/JulianDCediel](https://github.com/JulianDCediel/PasteleriaMorita)
+El panel interno maneja inventario y recetas, cocina, vitrina, punto de venta, pedidos por encargo con abonos, clientes, nómina y finanzas, y la tienda deja comprar en línea con domicilio opcional y calificar los productos que el cliente ya recibió. Las ventas generan factura electrónica ante la DIAN, los pagos por transferencia se cobran con QR por medio de Wompi y el cliente recibe avisos por WhatsApp cuando su pedido está listo o entregado. El nombre, el logo, los colores y los textos de la tienda se cambian desde el panel, así que sirve para cualquier pastelería.
 
-## 📫 ¿Cómo contactarme?
+Repositorio privado (`proyecto-pasteleria`), con gusto lo muestro si me lo piden.
 
-- 📧 Email: d.avid123jdcg@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/julianced](https://linkedin.com/in/julianced)  
-- 🌐 GitHub: [github.com/JulianDCediel](https://github.com/JulianDCediel)
+## Otros proyectos
 
----
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [PasteleriaMorita](https://github.com/JulianDCediel/PasteleriaMorita) | Tienda en línea y panel administrativo para una pastelería, con pagos por Mercado Pago y facturas en PDF | Django, PostgreSQL |
+| [PruebaTecnicaELVAAI](https://github.com/JulianDCediel/PruebaTecnicaELVAAI) | Gestor de tareas fullstack con roles y estados | FastAPI, React, PostgreSQL |
+| [PruebaTecnica](https://github.com/JulianDCediel/PruebaTecnica) | API REST de tareas con JWT y migraciones ([demo](https://pruebatecnica-kjmp.onrender.com/docs)) | FastAPI, PostgreSQL, Alembic |
+| [IngenieriaEconomica2](https://github.com/JulianDCediel/IngenieriaEconomica2) | Simulador de créditos e inversiones con conversión de tasas | JavaScript |
+| [Colegio](https://github.com/JulianDCediel/Colegio) | Sitio web de un colegio técnico ([ver sitio](https://juliandcediel.github.io/Colegio/)) | HTML, CSS |
+| [AplicacionVacunacion](https://github.com/JulianDCediel/AplicacionVacunacion) | Aplicación de escritorio para registrar jornadas de vacunación | Java Swing, MySQL |
+| [ViajesFeliz](https://github.com/JulianDCediel/ViajesFeliz) | Reservas de alojamientos | Java, JSP, Servlets, MySQL |
 
-💡 Siempre dispuesto a aprender, colaborar y aportar a proyectos que generen impacto. ¡Gracias por visitar mi perfil!
+## Contacto
+
+- Correo: d.avid123jdcg@gmail.com
+- LinkedIn: [linkedin.com/in/julianced](https://linkedin.com/in/julianced)
