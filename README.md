@@ -2,6 +2,8 @@
 
 Tecnólogo en Sistematización de Datos de la Universidad Distrital Francisco José de Caldas (2025), en Bogotá. Me gusta el desarrollo backend y web, sobre todo armar sistemas completos que resuelvan problemas reales de un negocio, desde la base de datos hasta la pantalla que usa el cliente.
 
+Mira mi portafolio en [juliandcediel.github.io](https://juliandcediel.github.io).
+
 ## Tecnologías
 
 | Área | Herramientas |
@@ -37,5 +39,6 @@ Repositorio privado (`proyecto-pasteleria`), con gusto lo muestro si me lo piden
 
 ## Contacto
 
+- Portafolio: [juliandcediel.github.io](https://juliandcediel.github.io)
 - Correo: d.avid123jdcg@gmail.com
 - LinkedIn: [linkedin.com/in/julianced](https://linkedin.com/in/julianced)
