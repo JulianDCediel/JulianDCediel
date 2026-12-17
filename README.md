@@ -1,6 +1,6 @@
 # Hola, soy Julián Cediel
 
-Tecnólogo en Sistematización de Datos de la Universidad Distrital Francisco José de Caldas (2025), en Bogotá. Me gusta el desarrollo backend y web, sobre todo armar sistemas completos que resuelvan problemas reales de un negocio, desde la base de datos hasta la pantalla que usa el cliente.
+Tecnólogo en Sistematización de Datos y estudiante de Ingeniería en Telemática en la Universidad Distrital Francisco José de Caldas, en Bogotá. Me gusta el desarrollo backend y web, sobre todo armar sistemas completos que resuelvan problemas reales de un negocio, desde la base de datos hasta la pantalla que usa el cliente.
 
 Mira mi portafolio en [juliandcediel.github.io](https://juliandcediel.github.io).
 
